@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./staticcWeb.css">
+<style>
+    #a1,#a2,#a3{
+        color: rgb(240, 240, 63);
+    }
+    nav{
+        height: 70px;
+    }
+</style>
+</head>
+<body>
+  <div class="nav1">
+<nav class="navbar navbar-expand-lg" style="background-color: rgb(243, 46, 46);">
+    <a class="navbar-brand ms-2" href="#" style="color: rgb(252, 251, 250);">
+        <b><i>Mario</i></b><i class="bi bi-rocket-takeoff" style="color: rgb(240, 240, 63);"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+         <li class="nav-item dropdown ms-auto">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        shop toys
+          </a>
+          <ul class="dropdown-menu" style="background-color: rgb(243, 46, 46);">
+            <li><a class="dropdown-item" href="#" style="color: rgb(245, 245, 30);">Action Toys and Vehicles</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Soft Toys</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Lifestyle</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown ms-4">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Brands
+          </a>
+          <ul class="dropdown-menu" style="background-color: rgb(243, 46, 46);">
+            <li><a class="dropdown-item" href="#" style="color: rgb(245, 245, 30);">Hamleys</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Lego</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Ureka</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown ms-4">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+        Sales
+          </a>
+          <ul class="dropdown-menu" style="background-color: rgb(243, 46, 46);">
+            <li><a class="dropdown-item" href="#" style="color: rgb(245, 245, 30);">Clearance Sales</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Shop under 1800</a></li>
+            <li><a class="dropdown-item" href="#" style="color: rgb(240, 240, 63);">Shop by Category</a></li>
+          </ul>
+        </li>
+    </div>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0"> <!--Me(margin end) is end and go to start,ms(margin start) is start and go to end-->
+    <li class="nav-item">
+      <a class="nav-link" href="#products" style="color: rgb(240, 240, 63);"><b>Shop</b><i class="bi bi-bag-check"></i></a>
+    </li>
+        <li class="nav-item">
+    <a class="nav-link" id="a1" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal"><b>Login</b> <i class="bi bi-gift-fill"></i></a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" id="a2" href="#wishlist"><b>wishlist</b> <i class="bi bi-heart"></i></a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" id="a3" href="#mybag"><b>My bag</b> <i class="bi bi-handbag"></i> </a>
+    </li>
+    </ul>
+
+    
+    <!-- <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" style="background-color: rgba(243, 46, 46, 0.464);">
+  <div class="modal-dialog">
+    <div class="modal-content" style="background-color: rgb(243, 46, 46);">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel" style="color: rgb(240, 240, 63);">WELCOME TO MARIO</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+     <input type="text" id="a1" placeholder="name" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <input type="email" placeholder="e-mail" id="a2" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <input type="number" placeholder="phone number" id="a3" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <h3 style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">How you know about mario?</h3>
+     <select name="" id="a4" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+        <option value="">Social media</option>
+        <option value="">Others</option>
+     </select>
+     <hr>
+     <input type="text" placeholder="city" id="a5" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <textarea name="" placeholder="comments" id="a6" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="b1" class="btn" data-bs-dismiss="modal" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">Sign up</button>
+        <button type="button" id="b2" class="btn" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+</div> -->
+</nav></div>
+ <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" style="background-color: rgba(243, 46, 46, 0.464);">
+  <div class="modal-dialog">
+    <div class="modal-content" style="background-color: rgb(243, 46, 46);">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel" style="color: rgb(240, 240, 63);">WELCOME TO MARIO</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+     <input type="text" id="a1" placeholder="name" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <input type="email" placeholder="e-mail" id="a2" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <input type="number" placeholder="phone number" id="a3" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <h3 style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">How you know about mario?</h3>
+     <select name="" id="a4" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+        <option value="">Social media</option>
+        <option value="">Others</option>
+     </select>
+     <hr>
+     <input type="text" placeholder="city" id="a5" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">
+     <hr>
+     <textarea name="" placeholder="comments" id="a6" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);"></textarea>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="b1" class="btn" data-bs-dismiss="modal" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">Sign up</button>
+        <button type="button" id="b2" class="btn" style="background-color: rgb(243, 46, 46); color: rgb(240, 240, 63);">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<br>
+<section id="products">
+  <h1>Products</h1>
+
+<div class="gallery">
+
+    <div class="col">
+        <h2>LEGO</h2>
+        <img src="./magnific_lego-pirate-ship-on-chopp_62jjZayiJO.png" alt="The Score">
+        <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>CACTUS</h2>
+        <img src="./magnific_a-small-talking-cactus-to_swENThEl8e.png" alt="Save Us">
+         <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>BLOCKS</h2>
+        <img src="./magnific_an-image-of-playing-block_swENoywl8e.png" alt="The Deal">
+         <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>PEPPA PIG</h2>
+        <img src="./magnific_a-soft-plush-peppa-pig-to_ubeLcZvQLD.png" alt="The Vampire Diaries">
+        <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>BUNNY</h2>
+        <img src="./magnific_glowing-bunny-toy-on-dark_LUC9m8nswO.png" alt="All The Light We Cannot See">
+         <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>AVENGERS</h2>
+        <img src="./marvel-4291663_1280.jpg" alt="The Mistake">
+        <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+    <div class="col">
+        <h2>MINION</h2>
+        <img src="./toy-3245426_1280.jpg" alt="The Legacy">
+         <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+    <div class="col">
+        <h2>POKEMON</h2>
+        <img src="./pokemon-1591427_1280.jpg" alt="The Legacy">
+         <button class="btn" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">Add to Cart</button>
+    </div>
+
+</div>
+</section><br>
+<section id="wishlist">
+  <h1>My Dream Toys</h1>
+  <ul class="list-group list-group-flush">
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">LEGO <i id="c4" class="bi bi-backspace-fill"></i><i class="bi bi-chat-left-heart-fill" id="c1" ></i></li>
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">POKEMON <i class="bi bi-backspace-fill"></i> <i class="bi bi-chat-left-heart-fill" id="c1"></i></li>
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">AVENGERS <i class="bi bi-backspace-fill"></i> <i class="bi bi-chat-left-heart-fill" id="c1"></i></li>
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">PEPPA PIG  <i class="bi bi-backspace-fill"></i><i class="bi bi-chat-left-heart-fill" id="c1"></i></li>
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">DORAEMON <i class="bi bi-backspace-fill"></i><i class="bi bi-chat-left-heart-fill" id="c1"></i></li>
+  <li class="list-group-item" style="color:rgb(243, 46, 46);">BARBIE <i class="bi bi-backspace-fill"></i><i class="bi bi-chat-left-heart-fill" id="c1"></i></li>
+</ul>
+</section><br><br>
+<section id="mybag">
+  <h1>Toy cloud</h1>
+  <div class="container mt-5">
+
+    <div class="bag-item d-flex align-items-center">
+        <img src="magnific_a-small-talking-cactus-to_swENThEl8e.png" class="product-img me-3" alt="Product">
+
+        <div class="flex-grow-1">
+            <h5>Cactus</h5>
+            <small>Size: M</small>
+        </div>
+
+        <div>
+            ₹499
+        </div>
+    </div>
+
+    <div class="bag-item d-flex align-items-center">
+        <img src="magnific_a-soft-plush-peppa-pig-to_ubeLcZvQLD.png" class="product-img me-3" alt="Product">
+
+        <div class="flex-grow-1">
+            <h5>Peppa pig</h5>
+            <small>Size: 32</small>
+        </div>
+
+        <div>
+            ₹999
+        </div>
+    </div>
+
+    <div class="text-end mt-4">
+        <h4>Total: ₹1498</h4>
+        <button class="btn btn-danger mt-2">
+            Checkout
+        </button>
+    </div>
+
+</div>
+
+</section>
+  <footer class=" text-center py-3 mt-5" style="background-color: rgb(243, 46, 46);color: rgb(240, 240, 63);">
+    <p class="mb-1"> &copy 2026 My Store. All Rights Reserved.</p>
+    <a href="#" class="text-white text-decoration-none me-3">About Us</a>
+    <a href="#" class="text-white text-decoration-none me-3">Contact</a>
+    <a href="#" class="text-white text-decoration-none">Privacy Policy</a>
+</footer> 
+<div id="carouselExampleIndicators" class="carousel slide mini-sub-carousel mx-auto" data-bs-ride="carousel">
+  <div class="carousel-indicators mb-2">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="Kidspanda_Slidr_New_Arrival.webp" class="d-block w-100" alt="Blackpink Group">
+    </div>
+    <div class="carousel-item">
+      <img src="./720c7457a6af70a649613d4b7b549994.jpg" class="d-block w-100" alt="Album Art">
+    </div>
+    <div class="carousel-item">
+      <img src="./jvl2_jvz2_170624.jpg" class="d-block w-100" alt="Jennie">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+   
+</body>
+</html>
